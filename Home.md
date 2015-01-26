@@ -15,10 +15,10 @@ You should be able to run it right off the bat and see whatever I'm printing on 
 ## Adding Libraries through MAVEN 2:
 
 ### Adding JUnite:
-1 see the following [Link](http://maven.apache.org/surefire/maven-surefire-plugin/examples/junit.html) to see how to add JUnite.
-2 We can either add the XML from the link I sent you or do it graphically if you have m2e
+1. see the following [Link](http://maven.apache.org/surefire/maven-surefire-plugin/examples/junit.html) to see how to add JUnite.
+2. We can either add the XML from the link I sent you or do it graphically if you have m2e
 with right click -> Maven -> add dependency
-3 also a useful setting to avoid having unused imports etc. :
+3. also a useful setting to avoid having unused imports etc. :
 Preferences -> Java -> Editor -> Save actions -> Activate & check "Organize Imports" & "Additional Actions"
 
 ## Misc Issues and Notes:
