@@ -2,7 +2,7 @@
 All these information are available on the Professors [Web Page](http://alcor.concordia.ca/~smw/soen6441/project/index.html#build1).
 
 
-# Functional Requirement
+# Description of Functional Requirement
 
 1. General game status (including at least the number of players and which player's turn is currently in effect; feel free to include other items you consider useful).
 2. How much money is available in the bank (just the total amount; we don't care about the denominations).
